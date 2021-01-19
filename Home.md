@@ -1,2 +1,2 @@
-# _Bienvenido a el proyecto videogame wiki!**_
+# _Bienvenido a el proyecto videogame wiki!_
 
